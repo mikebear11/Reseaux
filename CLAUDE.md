@@ -124,6 +124,20 @@ demander. Copie de `blader/humanizer` (MIT) avec un en-tête d'adaptation en
 français qui garde les règles ci-dessus prioritaires. Sur Instagram, elle
 s'ajoute à `ig-human` et `caption.py`, elle ne les remplace pas.
 
+## Skills marketing (marketingskills)
+
+14 skills copiées de `coreyhaines31/marketingskills` (MIT, commit 68882ca du
+01/12/2026), installées le 01/12/2026 à la demande de l'utilisateur :
+`product-marketing` (fiche de contexte `.agents/product-marketing.md`, lue par
+les autres ; à remplir avec des faits de la brasserie), `cold-email`,
+`prospecting`, `sales-enablement`, `public-relations`, `events`,
+`co-marketing`, `influencer-marketing`, `copywriting`, `schema`, `ai-seo`,
+`marketing-plan`, `content-strategy`, `emails`. Chacune porte un en-tête
+d'adaptation (français, règles ci-dessus prioritaires, transposer du SaaS à la
+brasserie). Elles citent parfois des skills du dépôt d'origine non installées
+(ex. `social`, `seo-audit`) : utiliser à la place les skills `ig-*`,
+`seo-local` et `avis-google` d'ici. Instagram reste traité par les skills `ig-*`.
+
 ## Outils de réserve (à mettre en place seulement si besoin)
 
 - **Context7** (`upstash/context7`, MIT) : documentation à jour des
