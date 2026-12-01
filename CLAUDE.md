@@ -104,6 +104,12 @@ poser la question.
   01/12/2026). L'environnement « Le goat » a un accès réseau complet : y lancer
   les sessions qui ont besoin du web. Si une page est bloquée, se rabattre sur
   Firecrawl (`firecrawl_scrape`, format `screenshot`) et le dire.
+- Nos créations aussi (sites, pages, carrousels, visuels…) : les ouvrir avec
+  Playwright, les capturer en mobile (le plus important pour Instagram et un
+  site local) et sur ordinateur, les utiliser comme un visiteur (liens,
+  boutons, formulaires, lisibilité, temps de chargement), puis donner un retour
+  sans complaisance : ce qui marche, ce qui casse, les changements proposés,
+  adaptés au public et à la situation. Montrer les captures avec le retour.
 - Limite qui reste : jamais d'automatisation de compte Instagram (voir
   « Publication »). Lire et capturer des pages publiques, oui. Se connecter,
   liker, suivre, commenter, publier, non.
