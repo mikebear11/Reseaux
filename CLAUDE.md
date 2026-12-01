@@ -114,6 +114,16 @@ poser la question.
   « Publication »). Lire et capturer des pages publiques, oui. Se connecter,
   liker, suivre, commenter, publier, non.
 
+## Textes : relecture `humanizer`, toujours
+
+Décidé par l'utilisateur le 01/12/2026 : tout texte destiné à l'extérieur
+(mails, articles, pages web, posts et textes de plateformes, fiches
+d'annuaires, presse), pour les professionnels comme pour les particuliers,
+passe par la skill `.claude/skills/humanizer` avant d'être montré. Sans
+demander. Copie de `blader/humanizer` (MIT) avec un en-tête d'adaptation en
+français qui garde les règles ci-dessus prioritaires. Sur Instagram, elle
+s'ajoute à `ig-human` et `caption.py`, elle ne les remplace pas.
+
 ## Outils de réserve (à mettre en place seulement si besoin)
 
 - **Context7** (`upstash/context7`, MIT) : documentation à jour des
