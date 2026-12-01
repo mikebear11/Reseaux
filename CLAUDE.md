@@ -90,6 +90,40 @@ Les autres agents intégrés (`Explore`, `general-purpose`, `web-fetch`, `Plan`)
 servent au cas par cas. Ne lancer un agent que si le travail le justifie :
 une vérification de deux minutes se fait sans agent.
 
+## Pages web et visuels : Playwright, sans demander
+
+Décidé par l'utilisateur le 01/12/2026 : dès qu'une demande porte sur une page
+internet, une capture d'écran ou un autre visuel, s'en servir directement, sans
+poser la question.
+
+- Playwright et Chromium sont préinstallés dans chaque conteneur cloud
+  (`require('playwright')`, `chromium.launch()` sans option ; ne rien
+  réinstaller). Captures dans le scratchpad, ou dans le dépôt si elles doivent
+  être gardées. Captures montrées à l'utilisateur : `deviceScaleFactor: 2`.
+- Réseau : l'environnement « Default » bloque les sites web (403 au
+  01/12/2026). L'environnement « Le goat » a un accès réseau complet : y lancer
+  les sessions qui ont besoin du web. Si une page est bloquée, se rabattre sur
+  Firecrawl (`firecrawl_scrape`, format `screenshot`) et le dire.
+- Nos créations aussi (sites, pages, carrousels, visuels…) : les ouvrir avec
+  Playwright, les capturer en mobile (le plus important pour Instagram et un
+  site local) et sur ordinateur, les utiliser comme un visiteur (liens,
+  boutons, formulaires, lisibilité, temps de chargement), puis donner un retour
+  sans complaisance : ce qui marche, ce qui casse, les changements proposés,
+  adaptés au public et à la situation. Montrer les captures avec le retour.
+- Limite qui reste : jamais d'automatisation de compte Instagram (voir
+  « Publication »). Lire et capturer des pages publiques, oui. Se connecter,
+  liker, suivre, commenter, publier, non.
+
+## Textes : relecture `humanizer`, toujours
+
+Décidé par l'utilisateur le 01/12/2026 : tout texte destiné à l'extérieur
+(mails, articles, pages web, posts et textes de plateformes, fiches
+d'annuaires, presse), pour les professionnels comme pour les particuliers,
+passe par la skill `.claude/skills/humanizer` avant d'être montré. Sans
+demander. Copie de `blader/humanizer` (MIT) avec un en-tête d'adaptation en
+français qui garde les règles ci-dessus prioritaires. Sur Instagram, elle
+s'ajoute à `ig-human` et `caption.py`, elle ne les remplace pas.
+
 ## Outils de réserve (à mettre en place seulement si besoin)
 
 - **Context7** (`upstash/context7`, MIT) : documentation à jour des
