@@ -90,6 +90,24 @@ Les autres agents intégrés (`Explore`, `general-purpose`, `web-fetch`, `Plan`)
 servent au cas par cas. Ne lancer un agent que si le travail le justifie :
 une vérification de deux minutes se fait sans agent.
 
+## Pages web et visuels : Playwright, sans demander
+
+Décidé par l'utilisateur le 01/12/2026 : dès qu'une demande porte sur une page
+internet, une capture d'écran ou un autre visuel, s'en servir directement, sans
+poser la question.
+
+- Playwright et Chromium sont préinstallés dans chaque conteneur cloud
+  (`require('playwright')`, `chromium.launch()` sans option ; ne rien
+  réinstaller). Captures dans le scratchpad, ou dans le dépôt si elles doivent
+  être gardées. Captures montrées à l'utilisateur : `deviceScaleFactor: 2`.
+- Réseau : l'environnement « Default » bloque les sites web (403 au
+  01/12/2026). L'environnement « Le goat » a un accès réseau complet : y lancer
+  les sessions qui ont besoin du web. Si une page est bloquée, se rabattre sur
+  Firecrawl (`firecrawl_scrape`, format `screenshot`) et le dire.
+- Limite qui reste : jamais d'automatisation de compte Instagram (voir
+  « Publication »). Lire et capturer des pages publiques, oui. Se connecter,
+  liker, suivre, commenter, publier, non.
+
 ## Outils de réserve (à mettre en place seulement si besoin)
 
 - **Context7** (`upstash/context7`, MIT) : documentation à jour des
